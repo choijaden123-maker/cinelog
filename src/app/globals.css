@@ -1,0 +1,116 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f8fc;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+h2 {
+  margin-top: 30px;
+}
+
+.summary {
+  background: #e5f1ff;
+  padding: 12px;
+  border-radius: 7px;
+  margin: 20px 0;
+}
+
+.search {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  border: 1px solid #b8cce0;
+  border-radius: 5px;
+  background: white;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+button.active {
+  background: #b9dcff;
+  border-color: #8bbce9;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.movie-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  padding: 12px;
+}
+
+.movie-card h3 {
+  font-size: 16px;
+}
+
+.movie-card p {
+  color: #777;
+  font-size: 13px;
+}
+
+.empty {
+  padding: 30px;
+  text-align: center;
+  color: #888;
+}
+
+@media (max-width: 550px) {
+  .movie-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.menu {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.menu a {
+  background: white;
+  border: 1px solid #b8cce0;
+  padding: 9px 15px;
+  border-radius: 5px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu a:hover {
+  background: #b9dcff;
+}
